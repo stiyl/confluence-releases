@@ -1,34 +1,34 @@
 {
  "updater": 1,
- "version": "0.50.1",
- "manifest": "manifests/0.50.1.json",
- "pck_size": 376762224,
- "pck_sha256": "edc96ea808b2e65d995a5aeedfbf696bc63c4ce74d0f02b560879605aa669cd8",
+ "version": "0.51.0",
+ "manifest": "manifests/0.51.0.json",
+ "pck_size": 377060912,
+ "pck_sha256": "ae7945b25c3ffa1ddf11f857e8e40e0472bc550ddffd2917b5817e3368ea18d5",
  "platforms": {
   "windows": {
-   "version": "0.50.1",
-   "manifest": "manifests/0.50.1.json",
-   "pck_size": 376762224,
-   "pck_sha256": "edc96ea808b2e65d995a5aeedfbf696bc63c4ce74d0f02b560879605aa669cd8"
+   "version": "0.51.0",
+   "manifest": "manifests/0.51.0.json",
+   "pck_size": 377060912,
+   "pck_sha256": "ae7945b25c3ffa1ddf11f857e8e40e0472bc550ddffd2917b5817e3368ea18d5"
   },
   "linux_x86_64": {
-   "version": "0.50.1",
-   "manifest": "manifests/linux_x86_64/0.50.1.json",
-   "pck_size": 376762224,
-   "pck_sha256": "edc96ea808b2e65d995a5aeedfbf696bc63c4ce74d0f02b560879605aa669cd8"
+   "version": "0.51.0",
+   "manifest": "manifests/linux_x86_64/0.51.0.json",
+   "pck_size": 377060912,
+   "pck_sha256": "ae7945b25c3ffa1ddf11f857e8e40e0472bc550ddffd2917b5817e3368ea18d5"
   },
   "linux_arm64": {
-   "version": "0.50.1",
-   "manifest": "manifests/linux_arm64/0.50.1.json",
-   "pck_size": 376760768,
-   "pck_sha256": "db04026fd9e604e6d5aa7bb1c6b043c692c5f60f19d3a4fd4189fc9d7b3f90fe"
+   "version": "0.51.0",
+   "manifest": "manifests/linux_arm64/0.51.0.json",
+   "pck_size": 377059456,
+   "pck_sha256": "7bac13a7c3a23e59a3ab0b56252fca2b531d422dc2d03e5bc5f1bd7ff2b30c97"
   },
   "macos": {
-   "version": "0.50.1",
-   "manifest": "manifests/macos/0.50.1.json",
-   "pck_size": 376762224,
-   "pck_sha256": "edc96ea808b2e65d995a5aeedfbf696bc63c4ce74d0f02b560879605aa669cd8"
+   "version": "0.51.0",
+   "manifest": "manifests/macos/0.51.0.json",
+   "pck_size": 377060912,
+   "pck_sha256": "ae7945b25c3ffa1ddf11f857e8e40e0472bc550ddffd2917b5817e3368ea18d5"
   }
  },
- "published": "2026-12-29T23:36:56Z"
+ "published": "2026-12-30T15:18:50Z"
 }
